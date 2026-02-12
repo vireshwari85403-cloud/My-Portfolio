@@ -1,0 +1,77 @@
+/* ===== General Styling ===== */
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f8ff;
+    text-align: center;
+}
+
+/* ===== Header ===== */
+
+header {
+    background-color: #004080;
+    color: white;
+    padding: 15px;
+}
+
+/* ID Selector */
+#heading {
+    font-size: 30px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Link Effects */
+nav a:hover {
+    color: yellow;
+}
+
+nav a:active {
+    color: red;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 8px;
+}
+
+/* Table Styling */
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+}
+
+/* Form Styling */
+input, textarea {
+    padding: 5px;
+    width: 200px;
+}
+
+input[type="submit"] {
+    background-color: #004080;
+    color: white;
+    border: none;
+    padding: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #004080;
+    color: white;
+    padding: 10px;
+}
+
